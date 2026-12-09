@@ -5,7 +5,7 @@
   "evaluation_interval_minutes": 5,
   "state": "SCANNING",
   "started_at": "2026-07-31T22:12:24Z",
-  "updated_at": "2026-12-09T04:17:49Z",
+  "updated_at": "2026-12-09T17:58:33Z",
   "tokens": "74683073",
   "cash_usd": "0",
   "core_floor_tokens": "37341536.50",
@@ -7017,6 +7017,11 @@
       "ts": 1796789869,
       "price": "0.000006222",
       "liquidity_usd": "530410.79"
+    },
+    {
+      "ts": 1796839113,
+      "price": "0.000006601",
+      "liquidity_usd": "562465.04"
     }
   ],
   "ledger": [],
@@ -7024,8 +7029,8 @@
     "rpc_disagreement_or_fallback"
   ],
   "missed_opportunity": {
-    "session_high": "0.000006222",
-    "session_low_after_high": "0.000006222",
+    "session_high": "0.000006601",
+    "session_low_after_high": "0.000006601",
     "maximum_retracement_pct": "0",
     "pump_detected": false,
     "sell_signal_armed": false,
@@ -7033,42 +7038,22 @@
     "classification": "MONITORING"
   },
   "market": {
-    "price_usd": "0.000006222",
-    "liquidity_usd": "530410.79",
-    "gas_usd": "0.01639874709870162684207804593487970875000",
+    "price_usd": "0.000006601",
+    "liquidity_usd": "562465.04",
+    "gas_usd": "0.1562677818927355405368092326887659778000",
     "returns": {
-      "20m": "-0.0115965051628276409849086576648133439237",
-      "1h": "-0.0115965051628276409849086576648133439237",
-      "4h": "-0.0115965051628276409849086576648133439237",
-      "6h": "-0.0115965051628276409849086576648133439237",
-      "24h": "-0.0235404896421845574387947269303201506591"
+      "20m": "0.060912889746062359369977499196399871424",
+      "1h": "0.060912889746062359369977499196399871424",
+      "4h": "0.060912889746062359369977499196399871424",
+      "6h": "0.060912889746062359369977499196399871424",
+      "24h": "0.061424666345071554912365332046952886316"
     },
     "rpc_agreement": false
   },
-  "equity_usd": "464.678080206",
-  "hold_equity_usd": "464.678080206",
+  "equity_usd": "492.982964873",
+  "hold_equity_usd": "492.982964873",
   "vs_hold_usd": "0E-9",
   "evaluation_ledger": [
-    {
-      "scheduled_at": null,
-      "started_at": "2026-08-16T14:56:12Z",
-      "completed_at": "2026-08-16T14:56:12Z",
-      "source_block": 25768358,
-      "data_status": "blocked",
-      "signal_status": "none",
-      "risk_status": "blocked",
-      "decision": "NOT_EVALUATED_DATA_INVALID",
-      "prior_state": "SCANNING",
-      "new_state": "SCANNING",
-      "reason_codes": [
-        "rpc_disagreement_or_fallback"
-      ],
-      "engine_version": "aggressive_pump_recycler_v1",
-      "config_hash": "a44a7cb58e01",
-      "code_commit": "e9ddc71d44df",
-      "state_before_hash": "80b42c919d7e4fe2",
-      "state_after_hash": "de60a7865ed78a24"
-    },
     {
       "scheduled_at": null,
       "started_at": "2026-08-16T15:12:32Z",
@@ -27053,9 +27038,29 @@
       "code_commit": "e4278f9d6dd0",
       "state_before_hash": "aea0f65b29f655e1",
       "state_after_hash": "39e11b3edaded77f"
+    },
+    {
+      "scheduled_at": null,
+      "started_at": "2026-12-09T17:58:33Z",
+      "completed_at": "2026-12-09T17:58:33Z",
+      "source_block": 26594264,
+      "data_status": "blocked",
+      "signal_status": "none",
+      "risk_status": "blocked",
+      "decision": "NOT_EVALUATED_DATA_INVALID",
+      "prior_state": "SCANNING",
+      "new_state": "SCANNING",
+      "reason_codes": [
+        "rpc_disagreement_or_fallback"
+      ],
+      "engine_version": "aggressive_pump_recycler_v1",
+      "config_hash": "a44a7cb58e01",
+      "code_commit": "dfca40358c5f",
+      "state_before_hash": "fc4854e712484082",
+      "state_after_hash": "4688087e60f23172"
     }
   ],
   "config_hash": "a44a7cb58e01",
-  "code_commit": "e4278f9d6dd0",
-  "last_source_block": 26590190
+  "code_commit": "dfca40358c5f",
+  "last_source_block": 26594264
 }
