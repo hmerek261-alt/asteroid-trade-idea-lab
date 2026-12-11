@@ -1,29 +1,19 @@
 {
-  "observed_at": 1796948419,
-  "age_seconds": 20,
+  "observed_at": 1797002566,
+  "age_seconds": 11,
   "rpc_agreement": false,
-  "providers_ok": 2,
+  "providers_ok": 1,
   "providers_total": 4,
   "observations": [
     {
       "provider": "publicnode",
-      "block": 26603348,
-      "block_hash": "0x0168343626f41d2496f3ba60dddd0491eb299d1701b6cd0c96f980b6b70a3f5b",
-      "timestamp": 1796948399,
-      "weth_reserve": "186.827700611154525808",
-      "token_reserve": "42666237326.366137353",
-      "gas_gwei": "0.059145047",
-      "latency_ms": 544
-    },
-    {
-      "provider": "1rpc",
-      "block": 26603346,
-      "block_hash": "0x976359d6e34174fa46c18bf57510f4825c47619a0ab02e5f6dd36bf0ef04d7de",
-      "timestamp": 1796948375,
-      "weth_reserve": "186.827700611154525808",
-      "token_reserve": "42666237326.366137353",
-      "gas_gwei": "0.063455858",
-      "latency_ms": 15614
+      "block": 26607842,
+      "block_hash": "0xba375c94b7d1c9b1537010ebf4c2e760012aa3350b19b141e1049820c3ac9847",
+      "timestamp": 1797002555,
+      "weth_reserve": "236.989929543436765836",
+      "token_reserve": "33678452049.075075637",
+      "gas_gwei": "0.897415029",
+      "latency_ms": 302
     }
   ],
   "errors": [
@@ -34,21 +24,25 @@
     {
       "provider": "cloudflare",
       "error": "RuntimeError"
+    },
+    {
+      "provider": "1rpc",
+      "error": "HTTPError"
     }
   ],
   "state": {
-    "block_number": 26603348,
-    "timestamp": 1796948399,
-    "token_reserve": "42666237326.366137353",
-    "weth_reserve": "186.827700611154525808",
-    "eth_usd": "1446.052238863878383038198608",
+    "block_number": 26607842,
+    "timestamp": 1797002555,
+    "token_reserve": "33678452049.075075637",
+    "weth_reserve": "236.989929543436765836",
+    "eth_usd": "1425.355392539201460964630755",
     "confidence": "invalid",
     "source": "scheduled public multi-RPC getReserves + DEX Screener"
   },
   "dex": {
-    "price_usd": "0.000006332",
-    "liquidity_usd": "540359.41",
-    "volume_24h_usd": "53044.67",
-    "change_24h_pct": "-2.2"
+    "price_usd": "0.00001003",
+    "liquidity_usd": "676135.5",
+    "volume_24h_usd": "172023.78",
+    "change_24h_pct": "61.33"
   }
 }
