@@ -5,7 +5,7 @@
   "evaluation_interval_minutes": 5,
   "state": "SCANNING",
   "started_at": "2026-07-31T22:12:24Z",
-  "updated_at": "2026-12-19T23:26:50Z",
+  "updated_at": "2026-12-20T02:04:01Z",
   "tokens": "74683073",
   "cash_usd": "0",
   "core_floor_tokens": "37341536.50",
@@ -18,7 +18,7 @@
   "completed_cycles": 0,
   "extra_tokens": "0",
   "last_action_at": 0,
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "actions_today": 0,
   "cycles_today": 0,
   "armed_peak_price": "0",
@@ -7162,56 +7162,41 @@
       "ts": 1797722810,
       "price": "0.000008095",
       "liquidity_usd": "637081.56"
+    },
+    {
+      "ts": 1797732241,
+      "price": "0.000008132",
+      "liquidity_usd": "639138.82"
     }
   ],
   "ledger": [],
   "blockers": [],
   "missed_opportunity": {
-    "session_high": "0.000008381",
-    "session_low_after_high": "0.000008094",
-    "maximum_retracement_pct": "-3.424412361293401742035556616155590025060",
+    "session_high": "0.000008132",
+    "session_low_after_high": "0.000008132",
+    "maximum_retracement_pct": "0",
     "pump_detected": false,
     "sell_signal_armed": false,
     "primary_blocker": null,
     "classification": "MONITORING"
   },
   "market": {
-    "price_usd": "0.000008095",
-    "liquidity_usd": "637081.56",
-    "gas_usd": "0.01105676886150895869362348529330344055000",
+    "price_usd": "0.000008132",
+    "liquidity_usd": "639138.82",
+    "gas_usd": "0.009804040433263718264302235240446678800000",
     "returns": {
-      "20m": "0.000123548307388188781813689152458611317",
-      "1h": "0.000123548307388188781813689152458611317",
-      "4h": "-0.0297255183986575572336090135442886251948",
-      "6h": "-0.0243461492105580330239845727371339038207",
-      "24h": "-0.0342400381770460510617990932951562872823"
+      "20m": "0.004570722668313773934527486102532427424",
+      "1h": "0.004570722668313773934527486102532427424",
+      "4h": "0.004694835680751173708920187793427230047",
+      "6h": "-0.0252906628311159055495625074913100803068",
+      "24h": "-0.0297100584655769001312492542656007636320"
     },
     "rpc_agreement": true
   },
-  "equity_usd": "604.559475935",
-  "hold_equity_usd": "604.559475935",
+  "equity_usd": "607.322749636",
+  "hold_equity_usd": "607.322749636",
   "vs_hold_usd": "0E-9",
   "evaluation_ledger": [
-    {
-      "scheduled_at": null,
-      "started_at": "2026-08-16T23:35:13Z",
-      "completed_at": "2026-08-16T23:35:13Z",
-      "source_block": 25770950,
-      "data_status": "blocked",
-      "signal_status": "none",
-      "risk_status": "blocked",
-      "decision": "NOT_EVALUATED_DATA_INVALID",
-      "prior_state": "SCANNING",
-      "new_state": "SCANNING",
-      "reason_codes": [
-        "rpc_disagreement_or_fallback"
-      ],
-      "engine_version": "aggressive_pump_recycler_v1",
-      "config_hash": "a44a7cb58e01",
-      "code_commit": "af2181f34aed",
-      "state_before_hash": "18a4c7c34d2a0267",
-      "state_after_hash": "308f28f7058fb829"
-    },
     {
       "scheduled_at": null,
       "started_at": "2026-08-16T23:50:25Z",
@@ -27196,9 +27181,29 @@
       "code_commit": "63d247af7136",
       "state_before_hash": "c6bf1cf62bc76ebf",
       "state_after_hash": "a9c3513ef709cb36"
+    },
+    {
+      "scheduled_at": null,
+      "started_at": "2026-12-20T02:04:01Z",
+      "completed_at": "2026-12-20T02:04:01Z",
+      "source_block": 26668477,
+      "data_status": "valid",
+      "signal_status": "none",
+      "risk_status": "passed",
+      "decision": "NO_TRADE_SIGNAL_WEAK",
+      "prior_state": "SCANNING",
+      "new_state": "SCANNING",
+      "reason_codes": [
+        "no_qualified_signal"
+      ],
+      "engine_version": "aggressive_pump_recycler_v1",
+      "config_hash": "a44a7cb58e01",
+      "code_commit": "4b69fbc1ef15",
+      "state_before_hash": "910b5e79ea4de0fc",
+      "state_after_hash": "f4f037e74cf12f32"
     }
   ],
   "config_hash": "a44a7cb58e01",
-  "code_commit": "63d247af7136",
-  "last_source_block": 26667694
+  "code_commit": "4b69fbc1ef15",
+  "last_source_block": 26668477
 }
