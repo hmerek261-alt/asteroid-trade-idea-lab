@@ -1,29 +1,29 @@
 {
-  "observed_at": 1797812387,
-  "age_seconds": 24,
+  "observed_at": 1797832409,
+  "age_seconds": 6,
   "rpc_agreement": false,
   "providers_ok": 2,
   "providers_total": 4,
   "observations": [
     {
       "provider": "publicnode",
-      "block": 26675133,
-      "block_hash": "0x0726b703d9ac72d7c8ed3df1ceecf2df60f26128f9857e36d77e02461bc58cde",
-      "timestamp": 1797812363,
-      "weth_reserve": "202.368150256618741443",
-      "token_reserve": "39697099599.4070061",
-      "gas_gwei": "0.046038743",
-      "latency_ms": 102
+      "block": 26676794,
+      "block_hash": "0x4c481c71a6134f7ba970764a63495abac858fadad0d4028f40f9d4a62e2d1f65",
+      "timestamp": 1797832403,
+      "weth_reserve": "201.496576619696039653",
+      "token_reserve": "39869660819.504047371",
+      "gas_gwei": "0.059747433",
+      "latency_ms": 205
     },
     {
       "provider": "cloudflare",
-      "block": 26675133,
-      "block_hash": "0x0726b703d9ac72d7c8ed3df1ceecf2df60f26128f9857e36d77e02461bc58cde",
-      "timestamp": 1797812363,
-      "weth_reserve": "202.368150256618741443",
-      "token_reserve": "39697099599.4070061",
-      "gas_gwei": "0.046038743",
-      "latency_ms": 1322
+      "block": 26676794,
+      "block_hash": "0x4c481c71a6134f7ba970764a63495abac858fadad0d4028f40f9d4a62e2d1f65",
+      "timestamp": 1797832403,
+      "weth_reserve": "201.496576619696039653",
+      "token_reserve": "39869660819.504047371",
+      "gas_gwei": "0.059747433",
+      "latency_ms": 1217
     }
   ],
   "errors": [
@@ -37,18 +37,18 @@
     }
   ],
   "state": {
-    "block_number": 26675133,
-    "timestamp": 1797812363,
-    "token_reserve": "39697099599.4070061",
-    "weth_reserve": "202.368150256618741443",
-    "eth_usd": "1540.270174230883754700926407",
+    "block_number": 26676794,
+    "timestamp": 1797832403,
+    "token_reserve": "39869660819.504047371",
+    "weth_reserve": "201.496576619696039653",
+    "eth_usd": "1506.762408740824575279438893",
     "confidence": "invalid",
     "source": "scheduled public multi-RPC getReserves + DEX Screener"
   },
   "dex": {
-    "price_usd": "0.000007852",
-    "liquidity_usd": "623482.51",
-    "volume_24h_usd": "47555.44",
-    "change_24h_pct": "-3.4"
+    "price_usd": "0.000007615",
+    "liquidity_usd": "607215.95",
+    "volume_24h_usd": "45478.27",
+    "change_24h_pct": "-3.96"
   }
 }
