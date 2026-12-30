@@ -1,54 +1,60 @@
 {
-  "observed_at": 1798581319,
-  "age_seconds": 8,
-  "rpc_agreement": false,
-  "providers_ok": 2,
+  "observed_at": 1798597129,
+  "age_seconds": 14,
+  "rpc_agreement": true,
+  "providers_ok": 3,
   "providers_total": 4,
   "observations": [
     {
       "provider": "publicnode",
-      "block": 26738783,
-      "block_hash": "0xb538403abdf85b9f64b599cba085d47b2bab958d15377768ad3592f85b7770c0",
-      "timestamp": 1798581311,
-      "weth_reserve": "197.16736975901989973",
-      "token_reserve": "40821178542.306661321",
-      "gas_gwei": "0.098475004",
-      "latency_ms": 374
+      "block": 26740090,
+      "block_hash": "0x85ad21262c04e4e2d0197c1795b33c0cd83b114bb5ead01d56ff6d9faa27baa2",
+      "timestamp": 1798597115,
+      "weth_reserve": "195.78025531085303276",
+      "token_reserve": "41111395000.501352008",
+      "gas_gwei": "0.047626816",
+      "latency_ms": 147
     },
     {
       "provider": "cloudflare",
-      "block": 26738783,
-      "block_hash": "0xb538403abdf85b9f64b599cba085d47b2bab958d15377768ad3592f85b7770c0",
-      "timestamp": 1798581311,
-      "weth_reserve": "197.16736975901989973",
-      "token_reserve": "40821178542.306661321",
-      "gas_gwei": "0.098475004",
-      "latency_ms": 828
+      "block": 26740090,
+      "block_hash": "0x85ad21262c04e4e2d0197c1795b33c0cd83b114bb5ead01d56ff6d9faa27baa2",
+      "timestamp": 1798597115,
+      "weth_reserve": "195.78025531085303276",
+      "token_reserve": "41111395000.501352008",
+      "gas_gwei": "0.046595065",
+      "latency_ms": 1300
+    },
+    {
+      "provider": "1rpc",
+      "block": 26740090,
+      "block_hash": "0x85ad21262c04e4e2d0197c1795b33c0cd83b114bb5ead01d56ff6d9faa27baa2",
+      "timestamp": 1798597115,
+      "weth_reserve": "195.78025531085303276",
+      "token_reserve": "41111395000.501352008",
+      "gas_gwei": "0.043126158",
+      "latency_ms": 4106
     }
   ],
   "errors": [
     {
       "provider": "llamarpc",
       "error": "HTTPError"
-    },
-    {
-      "provider": "1rpc",
-      "error": "HTTPError"
     }
   ],
   "state": {
-    "block_number": 26738783,
-    "timestamp": 1798581311,
-    "token_reserve": "40821178542.306661321",
-    "weth_reserve": "197.16736975901989973",
-    "eth_usd": "1537.672756928593756553971688",
-    "confidence": "invalid",
+    "block_number": 26740090,
+    "timestamp": 1798597115,
+    "token_reserve": "41111395000.501352008",
+    "weth_reserve": "195.78025531085303276",
+    "eth_usd": "1542.777736136395853862639538",
+    "confidence": "observed",
     "source": "scheduled public multi-RPC getReserves + DEX Screener"
   },
   "dex": {
-    "price_usd": "0.000007427",
-    "liquidity_usd": "606394.5",
-    "volume_24h_usd": "21616.82",
-    "change_24h_pct": "-0.94"
+    "price_usd": "0.000007347",
+    "liquidity_usd": "604106.94",
+    "volume_24h_usd": "21584.41",
+    "change_24h_pct": "-2.93"
   }
 }
